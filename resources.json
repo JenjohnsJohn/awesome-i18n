@@ -1,0 +1,18 @@
+[
+  {
+    "name": "unicode-org.github.io/icu",
+    "url": "https://unicode-org.github.io/icu/"
+  },
+  {
+    "name": "cldr.unicode.org",
+    "url": "https://cldr.unicode.org/"
+  },
+  {
+    "name": "formatjs.github.io",
+    "url": "https://formatjs.github.io/"
+  },
+  {
+    "name": "www.i18next.com",
+    "url": "https://www.i18next.com/"
+  }
+]
